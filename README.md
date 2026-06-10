@@ -59,10 +59,10 @@ A credit card issuer manages customers with very different spending, borrowing, 
 
 | File | Description |
 |---|---|
-| `FINAL_MIS_451.ipynb` | Main analysis notebook (Google Colab) |
+| `Code_final.ipynb` | Main analysis notebook (Google Colab) |
 | `CC GENERAL.csv` | Dataset |
-| `Report.pdf` | Detailed report (max 10 pages) |
-| `Presentation.pdf` | Slide deck |
+| `Report_final.pdf` | Detailed report (max 10 pages) |
+| `Slide_final.pdf` | Slide deck |
 
 ## How to Run
 
@@ -79,8 +79,8 @@ pip install pandas numpy scikit-learn matplotlib seaborn scipy
 | Name | IRN | GitHub |
 |---|---|---|
 | Nguyễn Trần Ngọc Thy | — | https://github.com/thynguyen1120/MIS-451 |
-| Phạm Hoàng Phúc | 2232300244 | _(add link)_ |
-| Đặng Hồ Trung Hiếu | 2232300128 | _(add link)_ |
+| Phạm Hoàng Phúc | 2232300244 | https://github.com/phucpham7724 |
+| Đặng Hồ Trung Hiếu | 2232300128 |https://github.com/trunghieumarketer |
 
 ---
 
