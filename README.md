@@ -78,7 +78,7 @@ pip install pandas numpy scikit-learn matplotlib seaborn scipy
 
 | Name | IRN | GitHub |
 |---|---|---|
-| Nguyễn Trần Ngọc Thy | — | https://github.com/thynguyen1120/MIS-451 |
+| Nguyễn Trần Ngọc Thy | 2232300307 | https://github.com/thynguyen1120/MIS-451 |
 | Phạm Hoàng Phúc | 2232300244 | https://github.com/phucpham7724 |
 | Đặng Hồ Trung Hiếu | 2232300128 |https://github.com/trunghieumarketer |
 
